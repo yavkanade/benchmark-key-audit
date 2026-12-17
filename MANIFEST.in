@@ -2,3 +2,5 @@ include LICENSE NOTICE.md
 recursive-include example *.py sources.json
 recursive-include tests *.py
 prune example/cache
+recursive-include case_study *.py sources.json evidence.json README.md
+prune case_study/cache

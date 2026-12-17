@@ -10,3 +10,4 @@ example/cache/
 *.part
 audit.html
 audit.json
+case_study/cache/

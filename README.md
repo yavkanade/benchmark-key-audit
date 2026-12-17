@@ -6,6 +6,21 @@ Check whether a benchmark score changed because the answer key changed. Compare 
 
 [Open the interactive demo](https://yavkanade.github.io/benchmark-key-audit/) · [Download v0.1.0](https://github.com/yavkanade/benchmark-key-audit/releases/tag/v0.1.0) · [Source credits](NOTICE.md)
 
+## Case study · The same 19-answer gap under both keys
+
+On 4,920 matched MMLU questions, OpenChat 3.5 finished 19 answers behind Yi-6B. Applying all 98 proposed corrections left the gap unchanged. What if a reviewer accepts only some of them?
+
+```text
+OpenChat 3.5 minus Yi-6B    Original   All proposals   Possible range
+Correct answers                 −19             −19      −45 to +7
+```
+
+The range assumes that each disputed item can keep its original label or take its proposed replacement. **Both complete keys favor Yi-6B.** A positive margin is possible under a mixed key. Excluding questions where any of the ten archived runs tied for its highest option score changes the range to **−38 to −10** on 3,703 items.
+
+[Explore the calculation](https://yavkanade.github.io/benchmark-key-audit/case-study/) · [Methods and sensitivity results](case_study/) · [One-page PDF](docs/case-study/answer-key-audit.pdf)
+
+Run `python -m case_study.replay` from the repository root to check the results offline using Python 3.11+. AI was heavily used in the development of this case study and its checks.
+
 ## Try the MMLU-Pro example
 
 From the extracted project folder, run

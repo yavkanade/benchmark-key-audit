@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Replaying 98 proposed answer changes on 4,920 archived MMLU items. An open-source evaluation case study by Irek.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>The same 19-answer gap under both keys · Benchmark Key Audit</title>
+<style>
+:root{--ink:#132f34;--sub:#45605f;--line:#d2ded9;--green:#006552;--dark:#123e39;--paper:#f7f8f4;--mint:#e1f2ea;--amber:#8c421c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #3380bd;outline-offset:4px}
+header{background:white;border-bottom:1px solid var(--line)}
+nav,main,footer{width:min(940px,calc(100% - 56px));margin:auto}
+nav,nav div,.top,.bottom,.presets,.marks,.head,.bar-label{display:flex;align-items:center;justify-content:space-between;gap:12px}
+nav{min-height:66px;font-size:14px}nav div{gap:24px}.brand{font-size:16px;font-weight:730;color:var(--ink);display:flex;gap:10px;align-items:center;text-decoration:none}
+.intro{padding:43px 0 28px}.tag{color:var(--green);letter-spacing:.12em;font-size:12px;text-transform:uppercase;font-weight:730}
+h1,h2,h3,p,figure{margin:0}h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.035em;line-height:1.13}
+h1{font-size:clamp(37px,4.8vw,55px);margin:12px 0 18px}h2{font-size:34px;margin:0 0 15px}h3{font-size:18px}
+.intro p{max-width:850px;font-size:19px;color:#2e4c4b}.intro b{color:var(--ink)}.lede{margin-top:11px}
+article{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.top{background:var(--dark);color:white;padding:23px 32px;align-items:center}
+.top .tag{color:#b5dfcd;font-size:11px}.top strong{display:block;font:normal 34px/1.3 Georgia,serif;margin:3px 0 0}
+.top span{font-size:13px;color:#d3e5de}.top>div{flex:1}.top>div+div{border-left:1px solid #4a6d64;padding-left:34px}
+.top>div:last-child{flex:1.1}.top>div:last-child strong{color:#bdedd5}
+figure{padding:25px 32px 27px}.head{align-items:flex-end;flex-wrap:wrap}.head small{color:var(--sub);font-size:14px}
+#margin{font:500 39px/1.15 Georgia,serif;color:var(--green);margin-right:10px}#leader{font-size:14px;font-weight:650}
+.plot{position:relative;margin:28px 12px 0;height:10px;border-radius:12px;background:linear-gradient(to right,#bdddd0 86.53846%,#f1cfb2 86.53846%)}
+.plot:before,.plot:after{content:"";position:absolute;top:-6px;bottom:-6px;width:1px;background:#496863;left:86.53846%}
+.plot:after{left:50%;background:transparent;border-left:1px dashed #3c6e62}
+#point{position:absolute;left:50%;border:3px solid white;background:var(--green);width:21px;height:21px;border-radius:50%;transform:translate(-50%,-50%);top:50%;z-index:1;box-shadow:0 0 0 1px #145349}
+.marks{position:relative;margin:13px 12px 22px;height:15px;color:var(--sub);font:13px/1.2 Consolas,monospace}.marks span{position:absolute;transform:translateX(-50%)}.marks span:nth-child(2){left:50%}.marks span:nth-child(3){left:86.53846%}.marks span:last-child{left:100%}
+.presets{justify-content:flex-start;flex-wrap:wrap;gap:7px;padding:0 0 22px}
+button{cursor:pointer;background:white;color:var(--dark);border:1px solid #c9d9d0;border-radius:7px;font:600 13px/1.3 system-ui;padding:9px 14px}button:hover{background:var(--mint)}button[aria-pressed="true"]{color:white;background:var(--green);border-color:var(--green)}
+.controls{border-top:1px solid var(--line);padding-top:19px;display:grid;grid-template-columns:1fr 1fr;gap:16px 40px}
+.bar-label{font-size:14px;font-weight:630}.bar-label span{color:var(--sub);font-weight:500}input{accent-color:var(--green);display:block;width:100%;margin:8px 0 0;cursor:pointer}output{font-family:Consolas,monospace;font-size:14px;font-weight:600}
+.note,figcaption{font-size:14px;color:var(--sub)}figcaption{margin-top:20px}.formula{color:var(--green);font-family:Consolas,monospace;display:block;font-size:15px;margin-bottom:6px}
+section{margin:38px 0}section p{max-width:855px;margin:12px 0}section p:last-child{margin-bottom:0}
+table{width:100%;border-collapse:collapse;font-size:15px;text-align:right;margin:20px 0 13px}td,th{padding:11px 10px;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left;padding-left:0}thead{color:var(--sub);font-size:13px}td:last-child{font-weight:700;color:var(--green)}td:first-child{width:46%}
+.samples{border-top:1px solid var(--line);padding-top:34px}.bottom{border-top:1px solid var(--line);padding:22px 0;flex-wrap:wrap;margin-top:28px;gap:16px}.bottom code{font:14px Consolas,monospace}
+footer{font-size:13px;color:var(--sub);padding:12px 0 40px;line-height:1.8}
+@media(max-width:690px){nav,main,footer{width:calc(100% - 32px)}nav{font-size:12px;min-height:54px}nav div{gap:12px}.brand{font-size:13px;gap:6px}.brand svg{width:20px}nav div a:first-child{display:none}.intro{padding:30px 0 22px}.intro p{font-size:16px}.tag{font-size:10.5px}.top{display:grid;grid-template-columns:1fr 1fr;padding:18px;gap:14px}.top>div+div{padding-left:15px}.top>div:last-child{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;border:0;border-top:1px solid #4a6d64;padding:12px 0 0}.top>div:last-child span{display:none}.top .tag{font-size:10px}.top strong{font-size:28px}.top span{font-size:12px}figure{padding:20px 17px}.head{align-items:start;flex-direction:column}.head small{font-size:13px}.presets{gap:6px}button{font-size:12px;padding:8px 9px}.controls{grid-template-columns:1fr;gap:17px}input{height:20px}.formula{font-size:12px}.marks{font-size:11px}.intro b{font-weight:660}section{margin:30px 0}h2{font-size:29px}table{font-size:13px}td,th{padding:9px 4px}thead{font-size:11px}td:first-child{width:38%}.bottom code{font-size:12px}}
+@media(max-width:370px){.intro .tag{font-size:9.3px;letter-spacing:.06em}.top span{font-size:10px}.brand svg{display:none}.bar-label{font-size:13px}th,td{font-size:11px}}
+</style>
+</head>
+<body>
+<header><nav><a href="../" class="brand"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><rect x="1" y="2" width="6" height="22" rx="2" fill="#163f38"/><rect x="10" y="2" width="6" height="14" rx="2" fill="#319678"/><rect x="19" y="2" width="6" height="7" rx="2" fill="#79c8ac"/><path d="M11 21l3 3 10-10" stroke="#12634a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Benchmark Key Audit</a><div><a href="#samples">Sensitivity</a><a href="answer-key-audit.pdf">PDF</a><a href="https://github.com/yavkanade/benchmark-key-audit/tree/main/case_study">Code &amp; data</a></div></nav></header>
+<main>
+<div class="intro"><div class="tag">Evaluation case study &nbsp; / &nbsp; Irek &nbsp; / &nbsp; 17 Dec 2026</div>
+<h1>The same 19-answer gap under both keys</h1>
+<p>On 4,920 MMLU questions, OpenChat 3.5 finished 19 correct answers behind Yi-6B. Applying all 98 proposed corrections gave both runs 37 more points. <b>The gap stayed at 19.</b></p>
+<p class="lede">If each edit can be accepted separately, the margin ranges from <b>−45 to +7</b>. Both complete keys favor Yi-6B. The mixed keys below are hypothetical.</p></div>
+<article aria-label="Interactive margin calculation">
+<div class="top"><div><div class="tag">Original key</div><strong>−19</strong><span>3,126 − 3,145</span></div><div><div class="tag">All proposals</div><strong>−19</strong><span>3,163 − 3,182</span></div><div><div class="tag">Possible margin</div><strong>−45 to +7</strong><span>OpenChat 3.5 minus Yi-6B</span></div></div>
+<figure>
+<div class="head"><div><h3>Try a mix of answer changes</h3><small>Positive values favor OpenChat 3.5.</small></div><div role="status"><span id="margin">−19</span><span id="leader">Yi-6B leads</span></div></div>
+<div class="plot" aria-hidden="true"><span id="point"></span></div>
+<div class="marks" aria-hidden="true"><span>−45</span><span>−19</span><span>0</span><span>+7</span></div>
+<div class="presets" role="group" aria-label="Example combinations">
+<button data-preset="0,0,0,0" aria-pressed="true">Original</button><button data-preset="8,10,12,7">All 98</button><button data-preset="8,10,0,0">Minimum</button><button data-preset="0,0,5,7">Tie</button><button data-preset="0,0,12,7">Maximum</button></div>
+<div class="controls">
+<label><span class="bar-label">−2 per edit <span><output id="o0">0</output> of 8</span></span><input type="range" min="0" max="8" value="0" aria-label="Number of minus two edits"></label>
+<label><span class="bar-label">−1 per edit <span><output id="o1">0</output> of 10</span></span><input type="range" min="0" max="10" value="0" aria-label="Number of minus one edits"></label>
+<label><span class="bar-label">+1 per edit <span><output id="o2">0</output> of 12</span></span><input type="range" min="0" max="12" value="0" aria-label="Number of plus one edits"></label>
+<label><span class="bar-label">+2 per edit <span><output id="o3">0</output> of 7</span></span><input type="range" min="0" max="7" value="0" aria-label="Number of plus two edits"></label>
+</div>
+<figcaption><span class="formula" id="formula">−19 − 2×0 − 0 + 0 + 2×0 = −19</span>Only 37 edits affect this margin. The other 61 leave it unchanged, even when both scores move. A two-point swing occurs when one run gains a point and the other loses one.</figcaption>
+</figure>
+</article>
+<section><h2>Why compare more than two keys?</h2>
+<p>A team reviewing proposed corrections may accept some and reject others. Here the changes that favor OpenChat add up to 26 points. Those that favor Yi subtract 26. Applying all of them hides both effects.</p>
+<p>Adding only the positive changes gives −19 + 26 = +7. Adding only the negative changes gives −19 − 26 = −45. These bounds assume that each item can independently keep its original answer or take its proposed replacement. They say nothing about which answer is correct.</p></section>
+<section class="samples" id="samples"><h2>Which questions count?</h2>
+<p>We compared ten archived runs, giving 45 pairs. In the full matched set, 44 pairs keep their order under every allowed key. OpenChat 3.5 and Yi-6B are the exception. Exclude questions where any run tied for its top choice and their margin stays between <b>−38 and −10</b>.</p>
+<table aria-label="Sensitivity of review counts to item selection"><thead><tr><th scope="col">Items retained</th><th scope="col">Items</th><th scope="col">Edits</th><th scope="col">Settled</th><th scope="col">Screen</th><th scope="col">Fixed list</th></tr></thead>
+<tbody>
+<tr><td>All matched, first maximum</td><td>4,920</td><td>98</td><td>44/45</td><td>68</td><td>37</td></tr>
+<tr><td>Exclude ties</td><td>3,703</td><td>67</td><td>45/45</td><td>39</td><td>0</td></tr>
+<tr><td>Exclude MMLU-Pro overlap</td><td>2,397</td><td>43</td><td>41/45</td><td>28</td><td>26</td></tr>
+<tr><td>Exclude overlap and ties</td><td>2,064</td><td>37</td><td>42/45</td><td>22</td><td>19</td></tr>
+<tr><td>Also exclude truncation flags</td><td>1,954</td><td>37</td><td>44/45</td><td>22</td><td>10</td></tr>
+</tbody></table>
+<p class="note"><b>Settled</b> counts pairs whose order is already determined. <b>Screen</b> keeps any edit that can move a pair’s margin. <b>Fixed list</b> counts the fewest labels a team must choose in advance to settle all pairwise outcomes, including ties, however the reviews turn out.</p>
+<p>When we keep tied scores, we take the first highest-scoring option, reproducing the archived correctness flags. The overlap check removes normalized question stems found in either of two MMLU-Pro snapshots. Phi-2 reports truncated inputs on 110 of the 2,064 questions. Removing them changes the starting scores even though none of the 110 answers was revised.</p>
+<p>The original comparison used the 2,064-question subset. The broader example above is a follow-up analysis of the same logs. The review counts are mathematical requirements for the specified task. We did not measure reviewer time, cost, or accuracy on new questions.</p></section>
+<section><h2>Reproduce the comparison</h2><p>The <a href="https://github.com/yavkanade/benchmark-key-audit/tree/main/case_study">source and methods</a> include an offline replay, a verified source manifest and individual examples showing why each required label can affect a decision.</p>
+<div class="bottom"><code>python -m case_study.replay</code><a href="answer-key-audit.pdf">Download the one-page case study</a></div></section>
+</main>
+<footer><b>Irek</b> · AI was heavily used in the development of this analysis, software and case study.<br>
+<a href="https://huggingface.co/datasets/cais/mmlu">MMLU</a> · <a href="https://aclanthology.org/2025.naacl-long.262/">MMLU-Redux</a> · <a href="https://huggingface.co/open-llm-leaderboard-old">Archived runs</a> · <a href="https://github.com/yavkanade/benchmark-key-audit/blob/main/NOTICE.md">Credits and licenses</a>
+</footer>
+<script>
+const sliders=[...document.querySelectorAll('input')], presets=[...document.querySelectorAll('button')], el=id=>document.getElementById(id);
+function update(){
+ const values=sliders.map(s=>s.valueAsNumber), [a,b,c,d]=values;
+ const margin=-19-2*a-b+c+2*d, text=margin<0?'−'+(-margin):margin>0?'+'+margin:'0';
+ values.forEach((v,i)=>el('o'+i).value=v);
+ presets.forEach(p=>p.setAttribute('aria-pressed',String(p.dataset.preset===values.join(','))));
+ el('margin').textContent=text;
+ el('leader').textContent=margin<0?'Yi-6B leads':margin>0?'OpenChat leads':'Tie';
+ el('point').style.left=((margin+45)/52*100)+'%';
+ el('formula').textContent='−19 − 2×'+a+' − '+b+' + '+c+' + 2×'+d+' = '+text;
+}
+presets.forEach(p=>p.addEventListener('click',()=>{p.dataset.preset.split(',').forEach((v,i)=>sliders[i].value=v);update()}));
+sliders.forEach(s=>s.addEventListener('input',update));
+update();
+</script>
+</body></html>
