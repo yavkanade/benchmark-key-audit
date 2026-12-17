@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "benchmark-key-audit"
+version = "0.1.0"
+description = "Compare multiple-choice benchmark revisions and rescore identical inputs with fixed predictions."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE.md"]
+authors = [{name = "Irek"}]
+dependencies = []
+[project.optional-dependencies]
+parquet = ["pyarrow>=15"]
+verify = ["pyarrow>=15", "duckdb>=1.2"]
+[project.scripts]
+benchmark-key-audit = "benchmark_key_audit.cli:main"
+[tool.setuptools]
+packages = ["benchmark_key_audit"]
+[tool.setuptools.package-data]
+benchmark_key_audit = ["report.html", "example.json.gz"]
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+[tool.ruff.lint.per-file-ignores]
+"example/reproduce.py" = ["E402"]

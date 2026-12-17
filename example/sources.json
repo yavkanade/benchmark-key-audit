@@ -1,0 +1,156 @@
+{
+  "DeepSeek-V2-Chat-0628_health.pred": {
+    "file": "DeepSeek-V2-Chat-0628/results/health_result.json",
+    "id": "leafspark/MMLU-Pro-Results",
+    "revision": "a257218df826a184c0b76a301fcb18562355ada8",
+    "sha256": "30499cfbeb3f27af823109cd35120ee203a0ccdefce137fb833f142bc06a62ab",
+    "url": "https://huggingface.co/datasets/leafspark/MMLU-Pro-Results/resolve/a257218df826a184c0b76a301fcb18562355ada8/DeepSeek-V2-Chat-0628/results/health_result.json"
+  },
+  "DeepSeek-V2-Chat-0628_law.pred": {
+    "file": "DeepSeek-V2-Chat-0628/results/law_result.json",
+    "id": "leafspark/MMLU-Pro-Results",
+    "revision": "a257218df826a184c0b76a301fcb18562355ada8",
+    "sha256": "6be7f8b655e19b75e32ff73584f8fa510ba954f54216bd39f734de91849099ad",
+    "url": "https://huggingface.co/datasets/leafspark/MMLU-Pro-Results/resolve/a257218df826a184c0b76a301fcb18562355ada8/DeepSeek-V2-Chat-0628/results/law_result.json"
+  },
+  "GPT-4o-mini_health.pred": {
+    "file": "GPT-4o-mini/results/health_result.json",
+    "id": "leafspark/MMLU-Pro-Results",
+    "revision": "a257218df826a184c0b76a301fcb18562355ada8",
+    "sha256": "002e25a8cfc61129625bc18b79bf54d31b7fdfda9aa6c1c105871ba83c9cb0ca",
+    "url": "https://huggingface.co/datasets/leafspark/MMLU-Pro-Results/resolve/a257218df826a184c0b76a301fcb18562355ada8/GPT-4o-mini/results/health_result.json"
+  },
+  "GPT-4o-mini_law.pred": {
+    "file": "GPT-4o-mini/results/law_result.json",
+    "id": "leafspark/MMLU-Pro-Results",
+    "revision": "a257218df826a184c0b76a301fcb18562355ada8",
+    "sha256": "f3b3fd02725c29fd71aa27828ac43ccce6b180cbccf69e6870a318dd916b9ecd",
+    "url": "https://huggingface.co/datasets/leafspark/MMLU-Pro-Results/resolve/a257218df826a184c0b76a301fcb18562355ada8/GPT-4o-mini/results/law_result.json"
+  },
+  "L3.1-70B-Hanami-x1-fp8-dynamic_health.pred": {
+    "file": "L3.1-70B-Hanami-x1-fp8-dynamic/health_result.json",
+    "id": "leafspark/MMLU-Pro-Results",
+    "revision": "a257218df826a184c0b76a301fcb18562355ada8",
+    "sha256": "729fc143a71d9d26454ad869008ed340240e0672106852cdbf416e5dcf714f63",
+    "url": "https://huggingface.co/datasets/leafspark/MMLU-Pro-Results/resolve/a257218df826a184c0b76a301fcb18562355ada8/L3.1-70B-Hanami-x1-fp8-dynamic/health_result.json"
+  },
+  "L3.1-70B-Hanami-x1-fp8-dynamic_law.pred": {
+    "file": "L3.1-70B-Hanami-x1-fp8-dynamic/law_result.json",
+    "id": "leafspark/MMLU-Pro-Results",
+    "revision": "a257218df826a184c0b76a301fcb18562355ada8",
+    "sha256": "83309112b15a3f7fa169ff4fec1191abb03aa82dad3ecdb8ddf1a3c15defac6c",
+    "url": "https://huggingface.co/datasets/leafspark/MMLU-Pro-Results/resolve/a257218df826a184c0b76a301fcb18562355ada8/L3.1-70B-Hanami-x1-fp8-dynamic/law_result.json"
+  },
+  "Midnight-Miqu-70B-v1.5_health.pred": {
+    "file": "Midnight-Miqu-70B-v1.5/results/health_result.json",
+    "id": "leafspark/MMLU-Pro-Results",
+    "revision": "a257218df826a184c0b76a301fcb18562355ada8",
+    "sha256": "21755ff1f7635ebd58400566abfb3353b482734f1d2769a32a8741b54c084062",
+    "url": "https://huggingface.co/datasets/leafspark/MMLU-Pro-Results/resolve/a257218df826a184c0b76a301fcb18562355ada8/Midnight-Miqu-70B-v1.5/results/health_result.json"
+  },
+  "Midnight-Miqu-70B-v1.5_law.pred": {
+    "file": "Midnight-Miqu-70B-v1.5/results/law_result.json",
+    "id": "leafspark/MMLU-Pro-Results",
+    "revision": "a257218df826a184c0b76a301fcb18562355ada8",
+    "sha256": "690a9dfb646895f97ec467b72a26adf3b9c2d00789961503aae4b5b8ba24af6f",
+    "url": "https://huggingface.co/datasets/leafspark/MMLU-Pro-Results/resolve/a257218df826a184c0b76a301fcb18562355ada8/Midnight-Miqu-70B-v1.5/results/law_result.json"
+  },
+  "Mistral-Large-2407_health.pred": {
+    "file": "Mistral-Large-2407/results/health_result.json",
+    "id": "leafspark/MMLU-Pro-Results",
+    "revision": "a257218df826a184c0b76a301fcb18562355ada8",
+    "sha256": "fe69d189c5c98471ba4051fad9d4cdf9c558f31c30b9a01c74a39bf2e5c91f1b",
+    "url": "https://huggingface.co/datasets/leafspark/MMLU-Pro-Results/resolve/a257218df826a184c0b76a301fcb18562355ada8/Mistral-Large-2407/results/health_result.json"
+  },
+  "Mistral-Large-2407_law.pred": {
+    "file": "Mistral-Large-2407/results/law_result.json",
+    "id": "leafspark/MMLU-Pro-Results",
+    "revision": "a257218df826a184c0b76a301fcb18562355ada8",
+    "sha256": "dfa4fdac3773b0400da60abe4705963cdcc5f42f296dd1ef3d6bb2408e7a5c09",
+    "url": "https://huggingface.co/datasets/leafspark/MMLU-Pro-Results/resolve/a257218df826a184c0b76a301fcb18562355ada8/Mistral-Large-2407/results/law_result.json"
+  },
+  "Mistral-Small-2409_health.pred": {
+    "file": "Mistral-Small-2409/results/health_result.json",
+    "id": "leafspark/MMLU-Pro-Results",
+    "revision": "a257218df826a184c0b76a301fcb18562355ada8",
+    "sha256": "0f7350744d0bdbe64321d22b731720629d31f3f1ae6ac4d2483626000f95a83f",
+    "url": "https://huggingface.co/datasets/leafspark/MMLU-Pro-Results/resolve/a257218df826a184c0b76a301fcb18562355ada8/Mistral-Small-2409/results/health_result.json"
+  },
+  "Mistral-Small-2409_law.pred": {
+    "file": "Mistral-Small-2409/results/law_result.json",
+    "id": "leafspark/MMLU-Pro-Results",
+    "revision": "a257218df826a184c0b76a301fcb18562355ada8",
+    "sha256": "7ea6c8246bd62353f66c53b4219936991d4830ab3ae411b499eb5a06cfccb742",
+    "url": "https://huggingface.co/datasets/leafspark/MMLU-Pro-Results/resolve/a257218df826a184c0b76a301fcb18562355ada8/Mistral-Small-2409/results/law_result.json"
+  },
+  "WizardLM-2-8x22B_health.pred": {
+    "file": "WizardLM-2-8x22B/results/health_result.json",
+    "id": "leafspark/MMLU-Pro-Results",
+    "revision": "a257218df826a184c0b76a301fcb18562355ada8",
+    "sha256": "f0ff6701be32770e731d79b98057d9fde019cddcbd3af2dcbad55876d1568ffd",
+    "url": "https://huggingface.co/datasets/leafspark/MMLU-Pro-Results/resolve/a257218df826a184c0b76a301fcb18562355ada8/WizardLM-2-8x22B/results/health_result.json"
+  },
+  "WizardLM-2-8x22B_law.pred": {
+    "file": "WizardLM-2-8x22B/results/law_result.json",
+    "id": "leafspark/MMLU-Pro-Results",
+    "revision": "a257218df826a184c0b76a301fcb18562355ada8",
+    "sha256": "a321b9ac85345d040bdc4fb6b07d13bcf1c0f0594085a0dc1f4722925f4c4b33",
+    "url": "https://huggingface.co/datasets/leafspark/MMLU-Pro-Results/resolve/a257218df826a184c0b76a301fcb18562355ada8/WizardLM-2-8x22B/results/law_result.json"
+  },
+  "magnum-72b-v1-fp8-dynamic_health.pred": {
+    "file": "magnum-72b-v1-fp8-dynamic/results/health_result.json",
+    "id": "leafspark/MMLU-Pro-Results",
+    "revision": "a257218df826a184c0b76a301fcb18562355ada8",
+    "sha256": "a6060e525ab077e0ff1d0bb174fd362093d03388b32eca401dc02311a16f181b",
+    "url": "https://huggingface.co/datasets/leafspark/MMLU-Pro-Results/resolve/a257218df826a184c0b76a301fcb18562355ada8/magnum-72b-v1-fp8-dynamic/results/health_result.json"
+  },
+  "magnum-72b-v1-fp8-dynamic_law.pred": {
+    "file": "magnum-72b-v1-fp8-dynamic/results/law_result.json",
+    "id": "leafspark/MMLU-Pro-Results",
+    "revision": "a257218df826a184c0b76a301fcb18562355ada8",
+    "sha256": "e545f7e52d823f0ded43e475fa433126833d7f2c929f976ce315062dee99da5f",
+    "url": "https://huggingface.co/datasets/leafspark/MMLU-Pro-Results/resolve/a257218df826a184c0b76a301fcb18562355ada8/magnum-72b-v1-fp8-dynamic/results/law_result.json"
+  },
+  "magnum-72b-v1_health.pred": {
+    "file": "magnum-72b-v1/results/health_result.json",
+    "id": "leafspark/MMLU-Pro-Results",
+    "revision": "a257218df826a184c0b76a301fcb18562355ada8",
+    "sha256": "a2e1e9db89f33bce086d1dee684c43de8b49d1e46d2228b46a8f3ce62c555302",
+    "url": "https://huggingface.co/datasets/leafspark/MMLU-Pro-Results/resolve/a257218df826a184c0b76a301fcb18562355ada8/magnum-72b-v1/results/health_result.json"
+  },
+  "magnum-72b-v1_law.pred": {
+    "file": "magnum-72b-v1/results/law_result.json",
+    "id": "leafspark/MMLU-Pro-Results",
+    "revision": "a257218df826a184c0b76a301fcb18562355ada8",
+    "sha256": "52c2827ac7c9ac9b084087c09b1f271eabc7c192f1d4d9566117cde62d045164",
+    "url": "https://huggingface.co/datasets/leafspark/MMLU-Pro-Results/resolve/a257218df826a184c0b76a301fcb18562355ada8/magnum-72b-v1/results/law_result.json"
+  },
+  "magnum-72b-v2-fp8-dynamic_health.pred": {
+    "file": "magnum-72b-v2-fp8-dynamic/health_result.json",
+    "id": "leafspark/MMLU-Pro-Results",
+    "revision": "a257218df826a184c0b76a301fcb18562355ada8",
+    "sha256": "93fe35350213b00c240ff5a584653c6cdcfd91f659ebaecf7a9ed0187afdef97",
+    "url": "https://huggingface.co/datasets/leafspark/MMLU-Pro-Results/resolve/a257218df826a184c0b76a301fcb18562355ada8/magnum-72b-v2-fp8-dynamic/health_result.json"
+  },
+  "magnum-72b-v2-fp8-dynamic_law.pred": {
+    "file": "magnum-72b-v2-fp8-dynamic/law_result.json",
+    "id": "leafspark/MMLU-Pro-Results",
+    "revision": "a257218df826a184c0b76a301fcb18562355ada8",
+    "sha256": "55dcd5f0317678646f2e3521a5d404d1e9850876ea88a7065cf291d3c10ac50d",
+    "url": "https://huggingface.co/datasets/leafspark/MMLU-Pro-Results/resolve/a257218df826a184c0b76a301fcb18562355ada8/magnum-72b-v2-fp8-dynamic/law_result.json"
+  },
+  "mmlupro_527feea0.parquet": {
+    "file": "data/test-00000-of-00001.parquet",
+    "id": "TIGER-Lab/MMLU-Pro",
+    "revision": "527feea0afed1de15a8c115abf7be4c912123315",
+    "sha256": "0e24a191921c2f453518a537a8b2117bd137e7714d4ef1565e9ba06c1ecb9ad8",
+    "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro/resolve/527feea0afed1de15a8c115abf7be4c912123315/data/test-00000-of-00001.parquet"
+  },
+  "mmlupro_73713573.parquet": {
+    "file": "data/test-00000-of-00001.parquet",
+    "id": "TIGER-Lab/MMLU-Pro",
+    "revision": "73713573382960a0c4288f612ce409427e5e76ff",
+    "sha256": "7be1cb1dc496f27b02b344523dc2abf8b2eedf6f38f69be7273db6c3db2dcf33",
+    "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro/resolve/73713573382960a0c4288f612ce409427e5e76ff/data/test-00000-of-00001.parquet"
+  }
+}
